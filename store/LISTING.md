@@ -22,6 +22,23 @@ The reminder-focused copy below is prepared for the next listing update; it has
 not yet been submitted. Use `dist/store-assets/00-merchant-reminder.png` as the
 lead screenshot, followed by the dashboard and search screenshots.
 
+### Search result artwork
+
+Upload [small-promo.png](small-promo.png) under **Store listing → Promotional
+images → Small promo tile**. This 440 × 280 RGB PNG fills the desktop search
+thumbnail. The 128px extension icon has its own field.
+
+<img src="small-promo.png" width="275" height="175" alt="Amex Offers: Auto-add and on-site alerts, with three payment cards and a check mark">
+
+To export the [vector source](small-promo.svg) again, run from the repository
+root with `sharp` installed:
+
+```sh
+node -e "require('sharp')('store/small-promo.svg', {density: 288}).resize(440, 280).removeAlpha().png().toFile('store/small-promo.png')"
+```
+
+### Listing details
+
 - Name: Amex Offer Auto-Adder
 - Publisher: Tyler Buza
 - Contact: tyler@buza.dev
