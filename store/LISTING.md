@@ -28,7 +28,7 @@ Upload [small-promo.png](small-promo.png) under **Store listing → Promotional
 images → Small promo tile**. This 440 × 280 RGB PNG fills the desktop search
 thumbnail. The 128px extension icon has its own field.
 
-<img src="small-promo.png" width="275" height="175" alt="Amex Offers: Auto-add and on-site alerts, with three payment cards and a check mark">
+<img src="small-promo.png" width="275" height="175" alt="Amex Offers: Auto-add and on-site alerts, with gold, platinum and blue cards on a midnight background">
 
 To export the [vector source](small-promo.svg) again, run from the repository
 root with `sharp` installed:
