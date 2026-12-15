@@ -9,10 +9,10 @@ Get a reminder on a merchant’s site when one of your cards has a matching Amex
 <p align="center"><a href="#firefox">Firefox install</a> · <a href="#quick-start">Quick start</a> · <a href="PRIVACY.md">Privacy policy</a></p>
 
 <p align="center">
-  <a href="assets/screenshots/merchant-reminder.png"><img src="assets/screenshots/merchant-reminder.png" alt="A merchant page with a reminder in the lower right: spend $50, get $10 back on Example Card, with an Add to card now button." width="900"></a>
+  <a href="assets/screenshots/merchant-reminder.png"><img src="assets/screenshots/merchant-reminder.png" alt="A Bose product page with an Amex Offer reminder for a Gold Card and an Add to card now button." width="900"></a>
 </p>
 
-That **“Spend $50, get $10 back”** reminder appears on the shop’s page itself. If the offer is already on a card, the reminder tells you which one. If it’s eligible but not yet added, choose **Add to card now** while signed in to Amex. Don’t want reminders at that shop? Use **×** to hide them for the session or permanently for that site.
+The reminder appears on the shop’s page itself. If the offer is already on a card, the reminder tells you which one. If it’s eligible but not yet added, choose **Add to card now** while signed in to Amex. Use **×** to hide reminders for the session or permanently for that site. The Bose offer shown here is an example; availability varies by card.
 
 ## Quick start
 
@@ -27,19 +27,23 @@ That **“Spend $50, get $10 back”** reminder appears on the shop’s page its
 **Follow a run.** The toolbar icon and on-page progress message show when enrollment is running. The popup shows recent additions and a breakdown by card, including supplementary cards returned by Amex.
 
 <details>
-<summary><strong>Screenshots: search, dashboard, and live progress</strong></summary>
+<summary><strong>Screenshots: live progress, reminders, search, and controls</strong></summary>
+
+#### Enrollment in progress
+
+![Illustrative Amex dashboard with the extension showing 12 offers added and 0 skipped in the lower-right corner](assets/screenshots/auto-add.png)
+
+#### An offer already on a card
+
+![A Citizen product page with an Amex Offer reminder identifying the Platinum Card and expiration date](assets/screenshots/card-reminder.png)
 
 #### One merchant, two cards
 
 ![Expanded offer search with an added offer and a separate eligible result for the same merchant](assets/screenshots/search-by-card.png)
 
-#### Dashboard
+#### Extension controls
 
-<img src="assets/screenshots/popup-dashboard.svg" alt="Dashboard with switches for automatic enrollment and merchant reminders, plus offer totals and search." width="390">
-
-#### Enrollment in progress
-
-<img src="assets/screenshots/live-progress.svg" alt="On-page progress message showing which card is being read." width="560">
+![Popup with separate switches for automatic enrollment and merchant reminders, a manual run button, and offer totals](assets/screenshots/controls.png)
 
 </details>
 

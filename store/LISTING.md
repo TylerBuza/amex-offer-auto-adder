@@ -4,11 +4,15 @@
 
 - Submitted November 15, 2026; dashboard confirmed **Pending review**.
 - Public listing verified live on November 17, 2026.
+- December 15, 2026: submitted a listing-only update with the Midnight small
+  promo tile, reminder-focused description, and five screenshots. The dashboard
+  confirmed **Pending review** with the auto-add screenshot first and Bose
+  second. Automatic publication after approval was selected.
 - Version: **2.0.1**; publisher: **Tyler Buza**.
 - Item ID: `binllhimembkpanceinpeogelljioehd`.
 - Visibility: public; free of charge; all regions.
 - Automatic publication after approval: enabled.
-- Uploaded: store ZIP, 128px icon, two 1280x800 screenshots.
+- Initial upload: store ZIP, 128px icon, two 1280x800 screenshots.
 - Saved: listing, privacy disclosures, permission justifications, privacy URL,
   and reviewer instructions (no shared financial-account credentials).
 - Google displayed its broad-host-permission extended-review notice.
@@ -18,9 +22,22 @@
 
 ## Store listing
 
-The reminder-focused copy below is prepared for the next listing update; it has
-not yet been submitted. Use `dist/store-assets/00-merchant-reminder.png` as the
-lead screenshot, followed by the dashboard and search screenshots.
+### Gallery
+
+Upload these five 1280 × 800 RGB PNGs in order:
+
+1. [Auto-add progress on an illustrated Amex dashboard](../assets/screenshots/auto-add.png)
+2. [Bose: add an eligible offer on the product page](../assets/screenshots/merchant-reminder.png)
+3. [Citizen: see which card already has an offer](../assets/screenshots/card-reminder.png)
+4. [Search by merchant and check enrollment by card](../assets/screenshots/search-by-card.png)
+5. [Automatic and manual enrollment, reminder settings, and totals](../assets/screenshots/controls.png)
+
+The gallery uses the packaged extension with a local, fictional account.
+The enlarged reminders appear on public Bose and Citizen product pages.
+The examples reflect reported offers at capture time, not guaranteed eligibility:
+[Bose](https://www.nextcard.com/tools/card-linked-offers/merchants/bose),
+[Citizen](https://www.nextcard.com/tools/card-linked-offers/merchants/citizenwatch),
+and [Sony](https://www.nextcard.com/tools/card-linked-offers/merchants/sony-2).
 
 ### Search result artwork
 
@@ -49,7 +66,11 @@ node -e "require('sharp')('store/small-promo.svg', {density: 288}).resize(440, 2
 - Privacy: https://github.com/TylerBuza/amex-offer-auto-adder/blob/main/PRIVACY.md
 - Price: Free
 
-### Short description
+### Short description (v2.0.1 manifest)
+
+Add eligible Amex Offers across your cards, search saved offers, and see merchant reminders. Independent tool by Tyler Buza.
+
+### Proposed short description for a future package
 
 Get Amex Offer reminders on matching shopping sites, auto-add eligible offers across your cards, and search saved deals.
 
@@ -57,40 +78,42 @@ Get Amex Offer reminders on matching shopping sites, auto-add eligible offers ac
 
 Get an Amex Offer reminder while you shop.
 
-Visit a matching merchant's website and see a small on-page reminder when your
-cached Amex Offers include a deal for that site. See the offer, its card, and the
-expiration date without switching back to Amex to look it up.
+Open your Amex dashboard while signed in to add eligible offers across your
+cards. Later, when you visit a matching store, a reminder in the bottom-right
+corner shows the deal, which card to use, and when the offer expires.
+
+For example, if you have a Bose offer, the reminder appears right on Bose.com.
+You can check whether it's already on your card before you pay. The screenshots
+show examples; offers and eligibility vary by card.
 
 MERCHANT-SITE OFFER REMINDERS
 - See an "Amex Offer available" reminder on matching shopping sites.
-- Check the deal and which card it is on before you pay.
-- See whether the displayed offer is already added. If it is still eligible,
-  use "Add to card now" from the reminder while signed in to Amex.
+- If an offer is eligible but not yet added, choose "Add to card now" from
+  the reminder while signed in to Amex.
 - Hide reminders for the current session or permanently for a site, or turn
   Merchant offer heads-up off in the extension.
 
-Run the extension on Amex first to cache your offers. Reminders use that local
-catalog, not a live search of every offer: availability and site matching may
-vary, and expired offers are hidden. Lower-confidence site matches are labeled
-"Possible Amex Offer." These are on-page reminders, not desktop notifications.
+Reminders use the offers saved in your browser during the last run. Expired
+offers are hidden. Less certain matches are labeled "Possible Amex Offer."
 
 AUTO-ADD ACROSS YOUR CARDS
-Use your existing signed-in American Express session to enroll eligible merchant
-offers across the cards returned by your account, including supported
-supplementary cards. Click Add offers now for a manual run, or use Auto-add on
-visit for automatic enrollment.
+
+With "Auto-add on visit" enabled, enrollment starts when you open a signed-in
+Amex page. Watch the number of offers added and skipped in the bottom-right
+corner. The extension checks the cards returned by American Express, including
+supported supplementary cards. You can also start a run with "Add offers now."
 
 SEARCH AND TRACK YOUR OFFERS
+
 Search cached eligible and added offers with card-specific status, deal details,
 and expiration dates. View local enrollment counts, recent additions, per-card
 run details, and live progress. Choose light, dark, or automatic appearance.
 
 Getting started:
-1. Sign in at global.americanexpress.com.
-2. Open the extension and click Add offers now.
-3. Keep Merchant offer heads-up enabled.
-4. Visit a matching merchant website to see its offer reminder, or search your
-   offers from the extension popup.
+1. Sign in at global.americanexpress.com and open your dashboard.
+2. Let auto-add finish, or open the extension and click "Add offers now."
+3. Leave "Merchant offer heads-up" enabled for on-page reminders.
+4. Visit a matching merchant website or open "Search my offers" in the popup.
 
 Auto-add on visit and merchant reminders are enabled on first install and can be
 turned off in the popup. Search reflects cached eligible/added offers, not
@@ -161,8 +184,8 @@ the popup before opening a signed-in Amex page if a manual run is preferred.
    offer heads-up to unregister reminder scripts.
 
 Offer availability varies by account. The developer cannot guarantee a particular
-test offer. Illustrative store screenshots use fictional fixture values in the
-actual popup, not a live financial account.
+test offer. Store screenshots use illustrative account data with the packaged
+popup, progress overlay, and merchant reminders.
 
 ## Build and upload
 
@@ -173,8 +196,13 @@ release ZIP. This build uses Chrome Web Store updates and only storage/scripting
 permissions in addition to host access.
 
 Store icon: store/icon128.png (96px artwork centered in a transparent 128px canvas,
-also included in the store build). Screenshots: 1280x800 PNGs of the actual
-popup with generic data. The README SVG mockups are not used as store screenshots.
+also included in the store build).
+
+To refresh the gallery after building, install Playwright and Sharp locally and
+run `node scripts/capture-store.mjs` with Microsoft Edge available. Only the two
+public product pages and their static resources require a network connection.
+The dashboard runs offline. Check `dist/store-assets/gallery/` at 640 × 400
+before copying the PNGs into `assets/screenshots/` without the numeric prefixes.
 
 The public privacy URL must be live before submission. Google must review and
 approve the listing before it becomes public.
